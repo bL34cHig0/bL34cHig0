@@ -5,7 +5,7 @@
   </picture>
 </h1>
 
-Engineer by day. Researcher by night. Lately I've been more involved in building security controls into software products and the infrastructure that powers them. I've developed a growing interest in research at the intersection of security & privacy, and AI/ML. I am open to opportunities within this domain.
+Engineer by day. Researcher by night. Lately I've been more involved in building security controls into software products and the infrastructure that powers them. I've developed a growing research interest at the intersection of security & privacy, and AI/ML. I am open to opportunities within this domain.
 
 [Tools](#tools) · [Certifications](#certifications) · [Talks](#talks) · [Hack Wednesday](#hack-wednesday) · [Projects](#projects) · [Writing](#writing) · [Activity](#activity) · [Contact](#contact)
 
